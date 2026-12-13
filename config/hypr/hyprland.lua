@@ -26,7 +26,7 @@ hl.monitor({
     output   = "DSI-1",
     mode     = "preferred",
     position = "auto",
-    scale    = 1,
+    scale    = 1.5,
     transform = 3,
 })
 
@@ -256,7 +256,7 @@ hl.config({
         sensitivity = 0, -- -1.0 - 1.0, 0 means no modification.
 
         touchpad = {
-            natural_scroll = false,
+            natural_scroll = true,
         },
     },
 })

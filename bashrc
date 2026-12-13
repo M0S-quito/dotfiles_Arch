@@ -8,6 +8,8 @@
 # alias
 alias ls='ls --color=auto'
 alias grep='grep --color=auto'
+## discord flatform error
+alias discord='discord --ozone-platform=x11'
 
 #PATH
 export PATH="$HOME/.local/bin:$PATH"
