@@ -1,0 +1,20 @@
+0): supplicant management interface state: disconnected -> scanning
+Dec 13 13:56:01 minibook NetworkManager[459]: <info>  [1797137761.9895] device (wlan0): supplicant interface state: scanning -> disconnected
+Dec 13 13:56:01 minibook NetworkManager[459]: <info>  [1797137761.9896] device (wlan0): Activation: (wifi) disconnected during association, retrying connection
+Dec 13 13:56:01 minibook NetworkManager[459]: <info>  [1797137761.9896] device (p2p-dev-wlan0): supplicant management interface state: scanning -> disconnected
+Dec 13 13:56:02 minibook NetworkManager[459]: <info>  [1797137762.4928] device (wlan0): supplicant interface state: disconnected -> scanning
+Dec 13 13:56:02 minibook NetworkManager[459]: <info>  [1797137762.4929] device (p2p-dev-wlan0): supplicant management interface state: disconnected -> scanning
+Dec 13 13:56:05 minibook NetworkManager[459]: <info>  [1797137765.3703] device (wlan0): supplicant interface state: scanning -> disconnected
+Dec 13 13:56:05 minibook NetworkManager[459]: <info>  [1797137765.3705] device (wlan0): Activation: (wifi) disconnected during association, retrying connection
+Dec 13 13:56:05 minibook NetworkManager[459]: <info>  [1797137765.3705] device (p2p-dev-wlan0): supplicant management interface state: scanning -> disconnected
+Dec 13 13:56:06 minibook NetworkManager[459]: <info>  [1797137766.3728] device (wlan0): supplicant interface state: disconnected -> scanning
+Dec 13 13:56:06 minibook NetworkManager[459]: <info>  [1797137766.3729] device (p2p-dev-wlan0): supplicant management interface state: disconnected -> scanning
+Dec 13 13:56:09 minibook NetworkManager[459]: <info>  [1797137769.4994] device (wlan0): supplicant interface state: scanning -> disconnected
+Dec 13 13:56:09 minibook NetworkManager[459]: <info>  [1797137769.4994] device (wlan0): Activation: (wifi) disconnected during association, retrying connection
+Dec 13 13:56:09 minibook NetworkManager[459]: <info>  [1797137769.4995] device (p2p-dev-wlan0): supplicant management interface state: scanning -> disconnected
+Dec 13 13:56:13 minibook NetworkManager[459]: <warn>  [1797137773.8053] device (wlan0): Activation: (wifi) association took too long
+Dec 13 13:56:13 minibook NetworkManager[459]: <info>  [1797137773.8055] device (wlan0): state change: config -> need-auth (reason 'none', managed-type: 'full')
+Dec 13 13:56:13 minibook NetworkManager[459]: <warn>  [1797137773.8059] device (wlan0): Activation: (wifi) asking for new secrets
+Dec 13 13:56:13 minibook NetworkManager[459]: <info>  [1797137773.8075] device (wlan0): state change: need-auth -> prepare (reason 'none', managed-type: 'full')
+Dec 13 13:56:13 minibook NetworkManager[459]: <info>  [1797137773.8081] device (wlan0): state change: prepare -> config (reason 'none', managed-type: 'full')
+Dec 13 13:56:13 minibook NetworkManager[459]: <info>  [1797137773.8086] device (wlan0): Activation: (wifi) connection 'SK_WiFiGIGA8054_5G' has security, and secrets exist.  No new secrets needed.

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xbel version="1.0"
+      xmlns:bookmark="http://www.freedesktop.org/standards/desktop-bookmarks"
+      xmlns:mime="http://www.freedesktop.org/standards/shared-mime-info"
+>
+  <bookmark href="appstream://org.kde.konsole.desktop" added="2026-12-12T09:43:35.566000Z" modified="2026-12-12T09:43:35.566000Z" visited="2026-12-12T09:43:35.566000Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/octet-stream"/>
+        <bookmark:applications>
+          <bookmark:application name="org.kde.discover.urlhandler" exec="plasma-discover %u" modified="2026-12-12T09:43:35.566000Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/m0squito/Downloads/tabaco_girl.jpg" added="2026-12-13T12:45:57.106145Z" modified="2026-12-13T12:45:57.124224Z" visited="2026-12-13T12:45:57.106148Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/jpeg"/>
+        <bookmark:applications>
+          <bookmark:application name="org.mozilla.firefox" exec="&apos;gio open %u&apos;" modified="2026-12-13T12:45:57.106152Z" count="1"/>
+          <bookmark:application name="xdg-desktop-portal-gtk" exec="&apos;xdg-desktop-portal-gtk %u&apos;" modified="2026-12-13T12:45:57.124221Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+</xbel>

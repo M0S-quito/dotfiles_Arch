@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+</head>
+<body>
+<span style="font-family:monospace"><span style="color:#000000;background-color:#ffffff;">[m0squito@minibook hyprland-minimal-setup]$ find configs -type f</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">configs/desktop-intel-nvidia/foot/foot.ini</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">configs/desktop-intel-nvidia/fuzzel/fuzzel.ini</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">configs/desktop-intel-nvidia/hypr/hypridle.conf</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">configs/desktop-intel-nvidia/hypr/hyprland.lua</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">configs/desktop-intel-nvidia/system/90-disable-logitech-wake.rules</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">configs/desktop-intel-nvidia/system/mt7925e-resume-fix</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">configs/desktop-intel-nvidia/system/sleep.conf.d-hibernate.conf</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">configs/desktop-intel-nvidia/system/vconsole.conf</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">configs/desktop-intel-nvidia/waybar/config.jsonc</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">configs/desktop-intel-nvidia/waybar/shared.jsonc</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">configs/ideapad-flex-5/foot/foot.ini</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">configs/ideapad-flex-5/fuzzel/fuzzel.ini</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">configs/ideapad-flex-5/hypr/hypridle.conf</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">configs/ideapad-flex-5/hypr/hyprland.lua</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">configs/ideapad-flex-5/waybar/config.jsonc</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">configs/ideapad-flex-5/waybar/shared.jsonc</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">configs/shared/bluetui/config.toml</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">configs/shared/dunst/dunstrc</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">configs/shared/examples/leogit.sh</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">configs/shared/greetd/config.toml</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">configs/shared/gtk-3.0/settings.ini</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">configs/shared/hypr/hyprlock.conf</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">configs/shared/hypr/scripts/audio-picker</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">configs/shared/hypr/scripts/close-workspace</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">configs/shared/hypr/scripts/power-menu</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">configs/shared/hypr/scripts/sys-stats</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">configs/shared/hypr/scripts/tui-panel</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">configs/shared/hypr/scripts/waybar-ws-listener</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">configs/shared/hypr/scripts/wifi-picker</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">configs/shared/hypr/scripts/ws-rename</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">configs/shared/hypr/scripts/ws-state</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">configs/shared/nwg-dock-hyprland/pinned</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">configs/shared/nwg-dock-hyprland/style.css</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">configs/shared/system/81-rapl-readable.rules</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">configs/shared/system/99-uinput.rules</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">configs/shared/system/grub.snippet</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">configs/shared/system/uinput.conf</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">configs/shared/systemd/user/hyprland-session.target</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">configs/shared/systemd/user/xremap.service</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">configs/shared/waybar/style.css</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">configs/shared/xfce4/helpers.rc</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">configs/shared/xfce4/helpers/foot.desktop</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">configs/shared/xremap/config.yml</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">configs/thinkpad-x1-carbon-5/foot/foot.ini</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">configs/thinkpad-x1-carbon-5/fuzzel/fuzzel.ini</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">configs/thinkpad-x1-carbon-5/hypr/hypridle.conf</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">configs/thinkpad-x1-carbon-5/hypr/hyprland.lua</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">configs/thinkpad-x1-carbon-5/waybar/config.jsonc</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">configs/thinkpad-x1-carbon-5/waybar/shared.jsonc</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">[m0squito@minibook hyprland-minimal-setup]$ ^C</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">[m0squito@minibook hyprland-minimal-setup]$ </span><span style="color:#000000;background-color:#ffffff;">&#160;</span><br><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">
+</span><br><br><span style="color:#000000;background-color:#ffffff;">
+</span><br></span></body>
+</html>

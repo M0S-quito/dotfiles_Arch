@@ -1,0 +1,25 @@
+[m0squito@minibook ~]$ pacman -Q | grep -E 'hypr|kitty|waybar|wofi|rofi|mako|brightnessctl|btop|wireplumber|wl-clipboard'
+alsa-card-profiles 1:1.6.12-1
+brightnessctl 0.5.1-3
+btop 1.4.8-1
+hyprcursor 0.1.14-1
+hyprgraphics 0.8.0-1
+hypridle 0.1.8-2
+hyprland 0.57.2-4
+hyprland-guiutils 0.2.2-8
+hyprland-qt-support 0.1.0-14
+hyprlang 0.6.8-5
+hyprlock 0.9.8-1
+hyprpaper 0.8.5-6
+hyprpolkitagent 0.2.0-5
+hyprtoolkit 0.8.0-1
+hyprutils 0.14.5-1
+hyprwire 0.3.1-3
+kitty 0.51.1-1
+kitty-shell-integration 0.51.1-1
+kitty-terminfo 0.51.1-1
+libwireplumber 0.5.21-1
+wireplumber 0.5.21-1
+wl-clipboard 1:2.3.0-1
+xdg-desktop-portal-hyprland 1.5.0-3
+[m0squito@minibook ~]$ 

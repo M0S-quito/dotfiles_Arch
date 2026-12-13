@@ -1,0 +1,43 @@
+[m0squito@minibook ~]ping -c 50 "$(ip route show default dev wlan0 | awk 'NR==1 {print $3}')")"
+PING 172.22.219.191 (172.22.219.191) 56(84) bytes of data.
+64 bytes from 172.22.219.191: icmp_seq=1 ttl=64 time=77.3 ms
+64 bytes from 172.22.219.191: icmp_seq=2 ttl=64 time=102 ms
+64 bytes from 172.22.219.191: icmp_seq=3 ttl=64 time=121 ms
+64 bytes from 172.22.219.191: icmp_seq=4 ttl=64 time=10.7 ms
+64 bytes from 172.22.219.191: icmp_seq=5 ttl=64 time=13.9 ms
+64 bytes from 172.22.219.191: icmp_seq=6 ttl=64 time=20.5 ms
+64 bytes from 172.22.219.191: icmp_seq=7 ttl=64 time=13.3 ms
+64 bytes from 172.22.219.191: icmp_seq=8 ttl=64 time=77.8 ms
+64 bytes from 172.22.219.191: icmp_seq=9 ttl=64 time=31.6 ms
+64 bytes from 172.22.219.191: icmp_seq=10 ttl=64 time=17.2 ms
+64 bytes from 172.22.219.191: icmp_seq=11 ttl=64 time=41.4 ms
+64 bytes from 172.22.219.191: icmp_seq=12 ttl=64 time=15.3 ms
+64 bytes from 172.22.219.191: icmp_seq=13 ttl=64 time=40.3 ms
+64 bytes from 172.22.219.191: icmp_seq=14 ttl=64 time=14.4 ms
+64 bytes from 172.22.219.191: icmp_seq=15 ttl=64 time=86.3 ms
+64 bytes from 172.22.219.191: icmp_seq=16 ttl=64 time=59.4 ms
+64 bytes from 172.22.219.191: icmp_seq=17 ttl=64 time=109 ms
+64 bytes from 172.22.219.191: icmp_seq=18 ttl=64 time=9.41 ms
+64 bytes from 172.22.219.191: icmp_seq=19 ttl=64 time=40.6 ms
+64 bytes from 172.22.219.191: icmp_seq=20 ttl=64 time=95.3 ms
+64 bytes from 172.22.219.191: icmp_seq=21 ttl=64 time=171 ms
+64 bytes from 172.22.219.191: icmp_seq=22 ttl=64 time=147 ms
+64 bytes from 172.22.219.191: icmp_seq=23 ttl=64 time=17.8 ms
+64 bytes from 172.22.219.191: icmp_seq=24 ttl=64 time=163 ms
+64 bytes from 172.22.219.191: icmp_seq=25 ttl=64 time=17.7 ms
+64 bytes from 172.22.219.191: icmp_seq=26 ttl=64 time=69.7 ms
+64 bytes from 172.22.219.191: icmp_seq=27 ttl=64 time=53.8 ms
+64 bytes from 172.22.219.191: icmp_seq=28 ttl=64 time=16.0 ms
+64 bytes from 172.22.219.191: icmp_seq=29 ttl=64 time=26.9 ms
+64 bytes from 172.22.219.191: icmp_seq=30 ttl=64 time=16.8 ms
+64 bytes from 172.22.219.191: icmp_seq=31 ttl=64 time=72.1 ms
+64 bytes from 172.22.219.191: icmp_seq=32 ttl=64 time=65.0 ms
+64 bytes from 172.22.219.191: icmp_seq=33 ttl=64 time=14.2 ms
+64 bytes from 172.22.219.191: icmp_seq=34 ttl=64 time=44.8 ms
+64 bytes from 172.22.219.191: icmp_seq=35 ttl=64 time=9.97 ms
+64 bytes from 172.22.219.191: icmp_seq=36 ttl=64 time=14.8 ms
+64 bytes from 172.22.219.191: icmp_seq=37 ttl=64 time=13.1 ms
+^C
+--- 172.22.219.191 ping statistics ---
+37 packets transmitted, 37 received, 0% packet loss, time 36057ms
+rtt min/avg/max/mdev = 9.408/52.156/170.588/45.064 ms

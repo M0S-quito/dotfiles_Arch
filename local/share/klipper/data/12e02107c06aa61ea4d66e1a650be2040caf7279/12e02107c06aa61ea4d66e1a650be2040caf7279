@@ -1,0 +1,1 @@
+ping -c 50 "$(ip route show default dev wlan0 | awk 'NR==1 {print $3}')"

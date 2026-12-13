@@ -1,0 +1,50 @@
+#
+# ~/.bashrc
+#
+
+# If not running interactively, don't do anything
+[[ $- != *i* ]] && return
+
+# alias
+alias ls='ls --color=auto'
+alias grep='grep --color=auto'
+
+#PATH
+export PATH="$HOME/.local/bin:$PATH"
+
+# Git information
+git_prompt() {
+    local branch dirty
+
+    branch=$(git symbolic-ref --short HEAD 2>/dev/null \
+        || git rev-parse --short HEAD 2>/dev/null) || return
+
+    if [[ -n "$(git status --porcelain 2>/dev/null)" ]]; then
+        dirty=" ✱"
+    fi
+
+    printf '  %s%s' "$branch" "$dirty"
+}
+
+# Prompt
+set_prompt() {
+    local status=$?
+    local arrow_color='\[\e[38;5;114m\]'
+
+    if (( status != 0 )); then
+        arrow_color='\[\e[38;5;203m\]'
+    fi
+
+    PS1='\[\e[38;5;240m\]╭─ '
+    PS1+='\[\e[38;5;255m\]\u'
+    PS1+='\[\e[38;5;240m\]@'
+    PS1+='\[\e[38;5;250m\]\h'
+    PS1+='\[\e[38;5;240m\] │ '
+    PS1+='\[\e[38;5;252m\]\w'
+    PS1+='\[\e[38;5;114m\]$(git_prompt)'
+    PS1+='\n\[\e[38;5;240m\]╰─'
+    PS1+="${arrow_color}❯ "
+    PS1+='\[\e[0m\]'
+}
+
+PROMPT_COMMAND=set_prompt

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+</head>
+<body>
+<span style="font-family:monospace"><span style="color:#000000;background-color:#ffffff;">@minibook ~]$ ping -c 50 192.168.45.1</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">PING 192.168.45.1 (192.168.45.1) 56(84) bytes of data.</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">64 bytes from 192.168.45.1: icmp_seq=1 ttl=64 time=0.931 ms</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">64 bytes from 192.168.45.1: icmp_seq=2 ttl=64 time=1.14 ms</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">64 bytes from 192.168.45.1: icmp_seq=3 ttl=64 time=0.887 ms</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">64 bytes from 192.168.45.1: icmp_seq=4 ttl=64 time=1.69 ms</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">64 bytes from 192.168.45.1: icmp_seq=5 ttl=64 time=0.934 ms</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">64 bytes from 192.168.45.1: icmp_seq=6 ttl=64 time=0.844 ms</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">64 bytes from 192.168.45.1: icmp_seq=7 ttl=64 time=0.945 ms</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">64 bytes from 192.168.45.1: icmp_seq=8 ttl=64 time=0.898 ms</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">64 bytes from 192.168.45.1: icmp_seq=9 ttl=64 time=0.992 ms</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">64 bytes from 192.168.45.1: icmp_seq=10 ttl=64 time=1.07 ms</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">64 bytes from 192.168.45.1: icmp_seq=11 ttl=64 time=34.1 ms</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">64 bytes from 192.168.45.1: icmp_seq=12 ttl=64 time=1.01 ms</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">64 bytes from 192.168.45.1: icmp_seq=13 ttl=64 time=49.3 ms</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">64 bytes from 192.168.45.1: icmp_seq=14 ttl=64 time=1.01 ms</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">64 bytes from 192.168.45.1: icmp_seq=15 ttl=64 time=55.7 ms</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">64 bytes from 192.168.45.1: icmp_seq=16 ttl=64 time=119 ms</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">64 bytes from 192.168.45.1: icmp_seq=17 ttl=64 time=38.0 ms</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">^C</span><br><span style="color:#000000;background-color:#ffffff;">
+</span><br></span></body>
+</html>

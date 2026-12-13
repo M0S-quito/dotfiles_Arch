@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+</head>
+<body>
+<span style="font-family:monospace"><span style="color:#000000;background-color:#ffffff;">m0squito@minibook hyprland-minimal-setup]$ cat deploy.sh </span><span style="color:#000000;background-color:#ffffff;">&#160;</span><br><span style="color:#000000;background-color:#ffffff;">#!/usr/bin/env bash</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;"># deploy.sh &lt;device-key&gt; — copy the live config into place for one machine.</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">#</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;"># &#160;&#160;./deploy.sh ideapad-flex-5</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;"># &#160;&#160;./deploy.sh desktop-intel-nvidia</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">#</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;"># Configs are split under configs/:</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;"># &#160;&#160;shared/ &#160;&#160;&#160;&#160;&#160;&#160;files identical on every machine</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;"># &#160;&#160;&lt;device-key&gt;/ files that differ on that machine (override/extend shared)</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;"># A given relative path lives in exactly one of the two, so deploying = the union</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;"># of shared + &lt;device-key&gt;. This copies the USER-SPACE config only</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;"># (~/.config, ~/.cache, ~/.local) — the frequently-redeployed stuff, no sudo.</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">#</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;"># System files (configs/*/system, configs/shared/greetd) go to /etc, /usr/lib,</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;"># etc. and are one-time sudo steps — deploy them by hand per SETUP.md.</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">set -euo pipefail</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">here="$(cd "$(dirname "$0")" &amp;&amp; pwd)"</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">dev="${1:-}"</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">avail="$(cd "$here/configs" 2&gt;/dev/null &amp;&amp; ls -d */ 2&gt;/dev/null | tr -d / | grep -v '^shared$' | paste -sd', ')"</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">if [ -z "$dev" ] || [ ! -d "$here/configs/$dev" ]; then</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;"> &#160;echo "usage: $0 &lt;device-key&gt; &#160;&#160;(available: ${avail:-none})" &gt;&amp;2</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;"> &#160;exit 1</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">fi</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">copytree() { &#160;&#160;# copytree &lt;srcroot&gt; &#160;— copy one config root into the live dirs</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;"> &#160;local s="$1"; [ -d "$s" ] || return 0</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;"> &#160;mkdir -p ~/.config/hypr/scripts ~/.config/foot ~/.config/fuzzel ~/.config/dunst \</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;"> &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;~/.config/waybar ~/.config/bluetui ~/.config/gtk-3.0 ~/.config/xremap \</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;"> &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;~/.config/systemd/user ~/.config/nwg-dock-hyprland ~/.config/xfce4 \</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;"> &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;~/.local/share/xfce4/helpers ~/.cache</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;"> &#160;[ -d "$s/hypr" ] &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&amp;&amp; cp -r "$s/hypr/." &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;~/.config/hypr/</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;"> &#160;[ -d "$s/foot" ] &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&amp;&amp; cp -r "$s/foot/." &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;~/.config/foot/</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;"> &#160;[ -d "$s/fuzzel" ] &#160;&#160;&#160;&#160;&#160;&#160;&#160;&amp;&amp; cp -r "$s/fuzzel/." &#160;&#160;&#160;&#160;&#160;&#160;&#160;~/.config/fuzzel/</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;"> &#160;[ -d "$s/dunst" ] &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&amp;&amp; cp -r "$s/dunst/." &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;~/.config/dunst/</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;"> &#160;[ -d "$s/waybar" ] &#160;&#160;&#160;&#160;&#160;&#160;&#160;&amp;&amp; cp -r "$s/waybar/." &#160;&#160;&#160;&#160;&#160;&#160;&#160;~/.config/waybar/</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;"> &#160;[ -d "$s/bluetui" ] &#160;&#160;&#160;&#160;&#160;&#160;&amp;&amp; cp -r "$s/bluetui/." &#160;&#160;&#160;&#160;&#160;&#160;~/.config/bluetui/</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;"> &#160;[ -d "$s/gtk-3.0" ] &#160;&#160;&#160;&#160;&#160;&#160;&amp;&amp; cp -r "$s/gtk-3.0/." &#160;&#160;&#160;&#160;&#160;&#160;~/.config/gtk-3.0/</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;"> &#160;[ -d "$s/xremap" ] &#160;&#160;&#160;&#160;&#160;&#160;&#160;&amp;&amp; cp -r "$s/xremap/." &#160;&#160;&#160;&#160;&#160;&#160;&#160;~/.config/xremap/</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;"> &#160;[ -d "$s/systemd/user" ] &#160;&amp;&amp; cp -r "$s/systemd/user/." &#160;~/.config/systemd/user/</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;"> &#160;[ -f "$s/nwg-dock-hyprland/style.css" ] &amp;&amp; cp "$s/nwg-dock-hyprland/style.css" ~/.config/nwg-dock-hyprland/</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;"> &#160;[ -f "$s/nwg-dock-hyprland/pinned" ] &#160;&#160;&#160;&amp;&amp; cp "$s/nwg-dock-hyprland/pinned" &#160;&#160;&#160;~/.cache/nwg-dock-pinned</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;"> &#160;[ -d "$s/xfce4/helpers" ] &amp;&amp; cp -r "$s/xfce4/helpers/." ~/.local/share/xfce4/helpers/</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;"> &#160;[ -f "$s/xfce4/helpers.rc" ] &amp;&amp; cp "$s/xfce4/helpers.rc" ~/.config/xfce4/</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;"> &#160;return 0 &#160;&#160;# don't let a trailing false [ -f ] test trip `set -e` at the caller</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">}</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">copytree "$here/configs/shared"</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">copytree "$here/configs/$dev"</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">chmod +x ~/.config/hypr/scripts/* 2&gt;/dev/null || true</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">echo "Deployed shared + $dev → ~/.config (+ ~/.cache, ~/.local)."</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">echo "System files (configs/$dev/system, configs/shared/system) are manual sudo steps — see SETUP.md."</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">[m0squito@minibook hyprland-minimal-setup]$ </span><br><span style="color:#000000;background-color:#ffffff;">
+</span><br></span></body>
+</html>

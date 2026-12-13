@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+</head>
+<body>
+<span style="font-family:monospace"><span style="color:#000000;background-color:#ffffff;">[m0squito@minibook ~]$ pacman -Q | grep -E 'hypr|kitty|waybar|wofi|rofi|mako|brightnessctl|btop|wireplumber|wl-clipboard'</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">alsa-card-p</span><span style="font-weight:bold;color:#ff5454;background-color:#ffffff;">rofi</span><span style="color:#000000;background-color:#ffffff;">les 1:1.6.12-1</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="font-weight:bold;color:#ff5454;background-color:#ffffff;">brightnessctl</span><span style="color:#000000;background-color:#ffffff;"> 0.5.1-3</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="font-weight:bold;color:#ff5454;background-color:#ffffff;">btop</span><span style="color:#000000;background-color:#ffffff;"> 1.4.8-1</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="font-weight:bold;color:#ff5454;background-color:#ffffff;">hypr</span><span style="color:#000000;background-color:#ffffff;">cursor 0.1.14-1</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="font-weight:bold;color:#ff5454;background-color:#ffffff;">hypr</span><span style="color:#000000;background-color:#ffffff;">graphics 0.8.0-1</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="font-weight:bold;color:#ff5454;background-color:#ffffff;">hypr</span><span style="color:#000000;background-color:#ffffff;">idle 0.1.8-2</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="font-weight:bold;color:#ff5454;background-color:#ffffff;">hypr</span><span style="color:#000000;background-color:#ffffff;">land 0.57.2-4</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="font-weight:bold;color:#ff5454;background-color:#ffffff;">hypr</span><span style="color:#000000;background-color:#ffffff;">land-guiutils 0.2.2-8</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="font-weight:bold;color:#ff5454;background-color:#ffffff;">hypr</span><span style="color:#000000;background-color:#ffffff;">land-qt-support 0.1.0-14</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="font-weight:bold;color:#ff5454;background-color:#ffffff;">hypr</span><span style="color:#000000;background-color:#ffffff;">lang 0.6.8-5</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="font-weight:bold;color:#ff5454;background-color:#ffffff;">hypr</span><span style="color:#000000;background-color:#ffffff;">lock 0.9.8-1</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="font-weight:bold;color:#ff5454;background-color:#ffffff;">hypr</span><span style="color:#000000;background-color:#ffffff;">paper 0.8.5-6</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="font-weight:bold;color:#ff5454;background-color:#ffffff;">hypr</span><span style="color:#000000;background-color:#ffffff;">polkitagent 0.2.0-5</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="font-weight:bold;color:#ff5454;background-color:#ffffff;">hypr</span><span style="color:#000000;background-color:#ffffff;">toolkit 0.8.0-1</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="font-weight:bold;color:#ff5454;background-color:#ffffff;">hypr</span><span style="color:#000000;background-color:#ffffff;">utils 0.14.5-1</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="font-weight:bold;color:#ff5454;background-color:#ffffff;">hypr</span><span style="color:#000000;background-color:#ffffff;">wire 0.3.1-3</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="font-weight:bold;color:#ff5454;background-color:#ffffff;">kitty</span><span style="color:#000000;background-color:#ffffff;"> 0.51.1-1</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="font-weight:bold;color:#ff5454;background-color:#ffffff;">kitty</span><span style="color:#000000;background-color:#ffffff;">-shell-integration 0.51.1-1</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="font-weight:bold;color:#ff5454;background-color:#ffffff;">kitty</span><span style="color:#000000;background-color:#ffffff;">-terminfo 0.51.1-1</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">lib</span><span style="font-weight:bold;color:#ff5454;background-color:#ffffff;">wireplumber</span><span style="color:#000000;background-color:#ffffff;"> 0.5.21-1</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="font-weight:bold;color:#ff5454;background-color:#ffffff;">wireplumber</span><span style="color:#000000;background-color:#ffffff;"> 0.5.21-1</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="font-weight:bold;color:#ff5454;background-color:#ffffff;">wl-clipboard</span><span style="color:#000000;background-color:#ffffff;"> 1:2.3.0-1</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">xdg-desktop-portal-</span><span style="font-weight:bold;color:#ff5454;background-color:#ffffff;">hypr</span><span style="color:#000000;background-color:#ffffff;">land 1.5.0-3</span><span style="color:#000000;background-color:#ffffff;">
+</span><br><span style="color:#000000;background-color:#ffffff;">[m0squito@minibook ~]$ </span><br><span style="color:#000000;background-color:#ffffff;">
+</span><br></span></body>
+</html>

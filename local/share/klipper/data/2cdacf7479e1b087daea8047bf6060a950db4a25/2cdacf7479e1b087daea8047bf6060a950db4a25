@@ -1,0 +1,20 @@
+@minibook ~]$ ping -c 50 192.168.45.1
+PING 192.168.45.1 (192.168.45.1) 56(84) bytes of data.
+64 bytes from 192.168.45.1: icmp_seq=1 ttl=64 time=0.931 ms
+64 bytes from 192.168.45.1: icmp_seq=2 ttl=64 time=1.14 ms
+64 bytes from 192.168.45.1: icmp_seq=3 ttl=64 time=0.887 ms
+64 bytes from 192.168.45.1: icmp_seq=4 ttl=64 time=1.69 ms
+64 bytes from 192.168.45.1: icmp_seq=5 ttl=64 time=0.934 ms
+64 bytes from 192.168.45.1: icmp_seq=6 ttl=64 time=0.844 ms
+64 bytes from 192.168.45.1: icmp_seq=7 ttl=64 time=0.945 ms
+64 bytes from 192.168.45.1: icmp_seq=8 ttl=64 time=0.898 ms
+64 bytes from 192.168.45.1: icmp_seq=9 ttl=64 time=0.992 ms
+64 bytes from 192.168.45.1: icmp_seq=10 ttl=64 time=1.07 ms
+64 bytes from 192.168.45.1: icmp_seq=11 ttl=64 time=34.1 ms
+64 bytes from 192.168.45.1: icmp_seq=12 ttl=64 time=1.01 ms
+64 bytes from 192.168.45.1: icmp_seq=13 ttl=64 time=49.3 ms
+64 bytes from 192.168.45.1: icmp_seq=14 ttl=64 time=1.01 ms
+64 bytes from 192.168.45.1: icmp_seq=15 ttl=64 time=55.7 ms
+64 bytes from 192.168.45.1: icmp_seq=16 ttl=64 time=119 ms
+64 bytes from 192.168.45.1: icmp_seq=17 ttl=64 time=38.0 ms
+^C

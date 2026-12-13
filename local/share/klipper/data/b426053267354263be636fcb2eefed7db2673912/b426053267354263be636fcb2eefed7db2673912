@@ -1,0 +1,1 @@
+pacman -Q | grep -E 'hypr|kitty|waybar|wofi|rofi|mako|brightnessctl|btop|wireplumber|wl-clipboard'
