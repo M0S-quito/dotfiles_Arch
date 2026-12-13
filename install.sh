@@ -1,4 +1,4 @@
-#!/usr/bin/env bash
+#/usr/bin/env bash
 
 set -e
 
@@ -23,8 +23,8 @@ link() {
     echo "[LINK] $dst -> $src"
 }
 
-# Install packages
-# sudo pacman -Syu --needed - < "$DOTFILES/packages.txt"
+Install packages
+sudo pacman -Syu --needed - < "$DOTFILES/packages.txt"
 
 # Link config
 for src in "$DOTFILES"/config/*; do
