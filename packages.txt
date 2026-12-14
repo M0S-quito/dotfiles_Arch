@@ -25,6 +25,7 @@ hyprlauncher
 hyprlock
 hyprpaper
 hyprpolkitagent
+hyprshutdown
 imagemagick
 intel-media-driver
 intel-ucode
@@ -38,7 +39,9 @@ libvpl
 linux
 linux-firmware
 linux-lts
+mako
 mkinitcpio
+moonlight-qt
 nano
 neovim
 network-manager-applet
@@ -56,6 +59,8 @@ slurp
 smartmontools
 sof-firmware
 sudo
+syncthing
+tailscale
 tmux
 ttf-jetbrains-mono-nerd
 vim
