@@ -14,6 +14,9 @@ alias discord='discord --ozone-platform=x11'
 #PATH
 export PATH="$HOME/.local/bin:$PATH"
 
+# source
+source "$HOME/.local/bin/obsidian.sh"
+
 # Git information
 git_prompt() {
     local branch dirty

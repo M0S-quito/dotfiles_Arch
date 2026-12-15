@@ -5,6 +5,7 @@ brightnessctl
 btop
 btrfs-progs
 cliphist
+code
 discord
 efibootmgr
 fastfetch
