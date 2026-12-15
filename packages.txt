@@ -1,11 +1,11 @@
 base
+base-devel
 bluez
 bluez-utils
 brightnessctl
 btop
 btrfs-progs
 cliphist
-code
 discord
 efibootmgr
 fastfetch

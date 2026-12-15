@@ -23,7 +23,21 @@ link() {
     echo "[LINK] $dst -> $src"
 }
 
-Install packages
+# AUR helper install
+if ! command -v yay >/dev/null 2>&1; then
+    sudo pacman -S --needed base-devel git
+
+    (
+        build_dir=$(mktemp -d)
+        trap 'rm -rf "$build_dir"' EXIT
+
+        git clone https://aur.archlinux.org/yay-bin.git "$build_dir/yay-bin"
+        cd "$build_dir/yay-bin" || exit 1
+        makepkg -si
+    )
+fi
+
+#Install packages
 sudo pacman -Syu --needed - < "$DOTFILES/packages.txt"
 
 # Link config
