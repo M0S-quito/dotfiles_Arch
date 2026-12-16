@@ -1,4 +1,4 @@
-#/usr/bin/env bash
+#!/usr/bin/env bash
 
 set -e
 
@@ -38,7 +38,7 @@ if ! command -v yay >/dev/null 2>&1; then
 fi
 
 #Install packages
-sudo pacman -Syu --needed - < "$DOTFILES/packages.txt"
+#sudo pacman -Syu --needed - < "$DOTFILES/packages.txt"
 
 # Link config
 for src in "$DOTFILES"/config/*; do
