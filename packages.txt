@@ -1,3 +1,4 @@
+android-tools
 base
 base-devel
 bluez
@@ -56,6 +57,7 @@ plasma-meta
 playerctl
 qt5-wayland
 qt6-wayland
+scrcpy
 slurp
 smartmontools
 sof-firmware
