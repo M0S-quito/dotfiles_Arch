@@ -8,7 +8,7 @@
 # alias
 alias ls='ls --color=auto'
 alias grep='grep --color=auto'
-
+alias sleep='systemctl suspend'
 #scrcpy adb close
 alias scrcpy='scrcpy --kill-adb-on-close'
 
