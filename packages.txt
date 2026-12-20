@@ -15,7 +15,9 @@ fcitx5-configtool
 fcitx5-gtk
 fcitx5-hangul
 fcitx5-qt
+fd
 firefox
+fzf
 git
 grim
 grub
@@ -35,6 +37,7 @@ iw
 iwd
 jq
 kitty
+lazygit
 libpulse
 libva-intel-driver
 libvpl
@@ -65,7 +68,9 @@ sudo
 syncthing
 tailscale
 tmux
+tree-sitter-cli
 ttf-jetbrains-mono-nerd
+unzip
 vim
 vpl-gpu-rt
 vulkan-intel

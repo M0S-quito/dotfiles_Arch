@@ -20,6 +20,19 @@
 ------------------
 ---- MONITORS ----
 ------------------
+-- External monitor (WS 1-7)
+hl.workspace_rule({ workspace = "1", monitor = "DP-1", default = true })
+hl.workspace_rule({ workspace = "2", monitor = "DP-1" })
+hl.workspace_rule({ workspace = "3", monitor = "DP-1" })
+hl.workspace_rule({ workspace = "4", monitor = "DP-1" })
+hl.workspace_rule({ workspace = "5", monitor = "DP-1" })
+hl.workspace_rule({ workspace = "6", monitor = "DP-1" })
+hl.workspace_rule({ workspace = "7", monitor = "DP-1" })
+
+-- Internal monitor (WS 8-10)
+hl.workspace_rule({ workspace = "8",  monitor = "DSI-1", default = true })
+hl.workspace_rule({ workspace = "9",  monitor = "DSI-1" })
+hl.workspace_rule({ workspace = "10", monitor = "DSI-1" })
 
 -- See https://wiki.hypr.land/confiuring/core/monitors/
 hl.monitor({
