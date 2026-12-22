@@ -9,6 +9,7 @@
 alias ls='ls --color=auto'
 alias grep='grep --color=auto'
 alias sleep='systemctl suspend'
+alias update='arch-update.sh'
 ## scrcpy adb close
 alias scrcpy='scrcpy --kill-adb-on-close'
 ## website
