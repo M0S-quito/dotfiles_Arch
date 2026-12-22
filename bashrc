@@ -18,41 +18,41 @@ alias GPT='firefox --new-window https://chatgpt.com/ >/dev/null 2>&1 &'
 export PATH="$HOME/.local/bin:$PATH"
 
 # source
-source "$HOME/.local/bin/obsidian.sh"
+source "$HOME/shared_storage/Obsidian/Obsidian/obsidian.sh"
 
 # Git information
 git_prompt() {
-    local branch dirty
+  local branch dirty
 
-    branch=$(git symbolic-ref --short HEAD 2>/dev/null \
-        || git rev-parse --short HEAD 2>/dev/null) || return
+  branch=$(git symbolic-ref --short HEAD 2>/dev/null ||
+    git rev-parse --short HEAD 2>/dev/null) || return
 
-    if [[ -n "$(git status --porcelain 2>/dev/null)" ]]; then
-        dirty=" ✱"
-    fi
+  if [[ -n "$(git status --porcelain 2>/dev/null)" ]]; then
+    dirty=" ✱"
+  fi
 
-    printf '  %s%s' "$branch" "$dirty"
+  printf '  %s%s' "$branch" "$dirty"
 }
 
 # Prompt
 set_prompt() {
-    local status=$?
-    local arrow_color='\[\e[38;5;114m\]'
+  local status=$?
+  local arrow_color='\[\e[38;5;114m\]'
 
-    if (( status != 0 )); then
-        arrow_color='\[\e[38;5;203m\]'
-    fi
+  if ((status != 0)); then
+    arrow_color='\[\e[38;5;203m\]'
+  fi
 
-    PS1='\[\e[38;5;240m\]╭─ '
-    PS1+='\[\e[38;5;255m\]\u'
-    PS1+='\[\e[38;5;240m\]@'
-    PS1+='\[\e[38;5;250m\]\h'
-    PS1+='\[\e[38;5;240m\] │ '
-    PS1+='\[\e[38;5;252m\]\w'
-    PS1+='\[\e[38;5;114m\]$(git_prompt)'
-    PS1+='\n\[\e[38;5;240m\]╰─'
-    PS1+="${arrow_color}❯ "
-    PS1+='\[\e[0m\]'
+  PS1='\[\e[38;5;240m\]╭─ '
+  PS1+='\[\e[38;5;255m\]\u'
+  PS1+='\[\e[38;5;240m\]@'
+  PS1+='\[\e[38;5;250m\]\h'
+  PS1+='\[\e[38;5;240m\] │ '
+  PS1+='\[\e[38;5;252m\]\w'
+  PS1+='\[\e[38;5;114m\]$(git_prompt)'
+  PS1+='\n\[\e[38;5;240m\]╰─'
+  PS1+="${arrow_color}❯ "
+  PS1+='\[\e[0m\]'
 }
 
 PROMPT_COMMAND=set_prompt

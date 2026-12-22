@@ -50,7 +50,9 @@ moonlight-qt
 nano
 neovim
 network-manager-applet
+nodejs
 noto-fonts-cjk
+npm
 openssh
 pipewire
 pipewire-alsa
