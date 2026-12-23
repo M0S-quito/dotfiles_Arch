@@ -1,0 +1,580 @@
+[04:18:41.043][info] [#0:/home/m0squito/dotfiles_Arch/local/share/nvim/mason/packages/lua-language-server/libexec/main.lua:71]: Lua Lsp startup, root: 	/home/m0squito/dotfiles_Arch/local/share/nvim/mason/packages/lua-language-server/libexec
+[04:18:41.043][info] [#0:/home/m0squito/dotfiles_Arch/local/share/nvim/mason/packages/lua-language-server/libexec/main.lua:72]: ROOT:	/home/m0squito/dotfiles_Arch/local/share/nvim/mason/packages/lua-language-server/libexec
+[04:18:41.043][info] [#0:/home/m0squito/dotfiles_Arch/local/share/nvim/mason/packages/lua-language-server/libexec/main.lua:73]: LOGPATH:	/home/m0squito/dotfiles_Arch/local/share/nvim/mason/packages/lua-language-server/libexec/log
+[04:18:41.043][info] [#0:/home/m0squito/dotfiles_Arch/local/share/nvim/mason/packages/lua-language-server/libexec/main.lua:74]: METAPATH:	/home/m0squito/dotfiles_Arch/local/share/nvim/mason/packages/lua-language-server/libexec/meta
+[04:18:41.044][info] [#0:/home/m0squito/dotfiles_Arch/local/share/nvim/mason/packages/lua-language-server/libexec/main.lua:75]: VERSION:	3.19.4
+[04:18:41.074][info] [#0:script/proto/proto.lua:260]: Listen Mode: stdio
+[04:18:41.074][info] [#0:script/service/service.lua:147]: 
+========= Medical Examination Report =========
+    --------------- Memory ---------------
+        Total: 1.861 MB
+        # 00 : 1.861 MB
+        # 01 : 0.000 MB
+        # 02 : 0.000 MB
+        # 03 : 0.000 MB
+        # 04 : 0.000 MB
+    --------------- Coroutine ---------------
+        Total:     0
+        Running:   0
+        Suspended: 0
+        Normal:    0
+        Dead:      0
+    --------------- Cache ---------------
+        Total: 1
+        Dead:  0
+    ---------------  RPC  ---------------
+        Holdon:   0
+        Waiting:  0
+==============================================
+[04:18:41.080][info] [#0:script/client.lua:677]: Client init	{
+  capabilities = {
+    general = {
+      positionEncodings = { "utf-8", "utf-16", "utf-32" }
+    },
+    textDocument = {
+      callHierarchy = {
+        dynamicRegistration = false
+      },
+      codeAction = {
+        codeActionLiteralSupport = {
+          codeActionKind = {
+            valueSet = { "", "quickfix", "refactor", "refactor.extract", "refactor.inline", "refactor.rewrite", "source", "source.organizeImports" }
+          }
+        },
+        dataSupport = true,
+        disabledSupport = true,
+        dynamicRegistration = true,
+        honorsChangeAnnotations = true,
+        isPreferredSupport = true,
+        resolveSupport = {
+          properties = { "edit", "command" }
+        }
+      },
+      codeLens = {
+        dynamicRegistration = false,
+        resolveSupport = {
+          properties = { "command" }
+        }
+      },
+      colorProvider = {
+        dynamicRegistration = true
+      },
+      completion = {
+        completionItem = {
+          commitCharactersSupport = true,
+          deprecatedSupport = true,
+          documentationFormat = { "markdown", "plaintext" },
+          insertReplaceSupport = true,
+          labelDetailsSupport = true,
+          preselectSupport = true,
+          resolveSupport = {
+            properties = { "additionalTextEdits", "command", "documentation", "detail" }
+          },
+          snippetSupport = true,
+          tagSupport = {
+            valueSet = { 1 }
+          }
+        },
+        completionItemKind = {
+          valueSet = { 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25 }
+        },
+        completionList = {
+          applyKindSupport = true,
+          itemDefaults = { "commitCharacters", "editRange", "insertTextFormat", "insertTextMode", "data" }
+        },
+        contextSupport = true,
+        dynamicRegistration = false
+      },
+      declaration = {
+        linkSupport = true
+      },
+      definition = {
+        dynamicRegistration = true,
+        linkSupport = true
+      },
+      diagnostic = {
+        dataSupport = true,
+        dynamicRegistration = true,
+        relatedDocumentSupport = true,
+        relatedInformation = true,
+        tagSupport = {
+          valueSet = { 1, 2 }
+        }
+      },
+      documentHighlight = {
+        dynamicRegistration = false
+      },
+      documentLink = {
+        dynamicRegistration = false,
+        tooltipSupport = false
+      },
+      documentSymbol = {
+        dynamicRegistration = false,
+        hierarchicalDocumentSymbolSupport = true,
+        symbolKind = {
+          valueSet = { 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26 }
+        },
+        tagSupport = {
+          valueSet = { 1 }
+        }
+      },
+      foldingRange = {
+        dynamicRegistration = false,
+        foldingRange = {
+          collapsedText = true
+        },
+        foldingRangeKind = {
+          valueSet = { "comment", "imports", "region" }
+        },
+        lineFoldingOnly = true
+      },
+      formatting = {
+        dynamicRegistration = true
+      },
+      hover = {
+        contentFormat = { "markdown", "plaintext" },
+        dynamicRegistration = true
+      },
+      implementation = {
+        linkSupport = true
+      },
+      inlayHint = {
+        dynamicRegistration = true,
+        resolveSupport = {
+          properties = { "textEdits", "tooltip", "command", "label.location", "label.tooltip", "label.command" }
+        }
+      },
+      inlineCompletion = {
+        dynamicRegistration = false
+      },
+      linkedEditingRange = {
+        dynamicRegistration = false
+      },
+      onTypeFormatting = {
+        dynamicRegistration = false
+      },
+      publishDiagnostics = {
+        dataSupport = true,
+        relatedInformation = true,
+        tagSupport = {
+          valueSet = { 1, 2 }
+        }
+      },
+      rangeFormatting = {
+        dynamicRegistration = true,
+        rangesSupport = true
+      },
+      references = {
+        dynamicRegistration = false
+      },
+      rename = {
+        dynamicRegistration = true,
+        honorsChangeAnnotations = true,
+        prepareSupport = true
+      },
+      selectionRange = {
+        dynamicRegistration = false
+      },
+      semanticTokens = {
+        augmentsSyntaxTokens = true,
+        dynamicRegistration = false,
+        formats = { "relative" },
+        multilineTokenSupport = true,
+        overlappingTokenSupport = true,
+        requests = {
+          full = {
+            delta = true
+          },
+          range = true
+        },
+        serverCancelSupport = false,
+        tokenModifiers = { "declaration", "definition", "readonly", "static", "deprecated", "abstract", "async", "modification", "documentation", "defaultLibrary" },
+        tokenTypes = { "namespace", "type", "class", "enum", "interface", "struct", "typeParameter", "parameter", "variable", "property", "enumMember", "event", "function", "method", "macro", "keyword", "modifier", "comment", "string", "number", "regexp", "operator", "decorator" }
+      },
+      signatureHelp = {
+        dynamicRegistration = false,
+        signatureInformation = {
+          activeParameterSupport = true,
+          documentationFormat = { "markdown", "plaintext" },
+          noActiveParameterSupport = true,
+          parameterInformation = {
+            labelOffsetSupport = true
+          }
+        }
+      },
+      synchronization = {
+        didSave = true,
+        dynamicRegistration = false,
+        willSave = true,
+        willSaveWaitUntil = true
+      },
+      typeDefinition = {
+        linkSupport = true
+      },
+      typeHierarchy = {
+        dynamicRegistration = false
+      }
+    },
+    window = {
+      showDocument = {
+        support = true
+      },
+      showMessage = {
+        messageActionItem = {
+          additionalPropertiesSupport = true
+        }
+      },
+      workDoneProgress = true
+    },
+    workspace = {
+      applyEdit = true,
+      codeLens = {
+        refreshSupport = true
+      },
+      configuration = true,
+      diagnostics = {
+        refreshSupport = true
+      },
+      didChangeConfiguration = {
+        dynamicRegistration = false
+      },
+      didChangeWatchedFiles = {
+        dynamicRegistration = false,
+        relativePatternSupport = true
+      },
+      executeCommand = {
+        dynamicRegistration = false
+      },
+      fileOperations = {
+        didCreate = false,
+        didDelete = false,
+        didRename = true,
+        dynamicRegistration = false,
+        willCreate = false,
+        willDelete = false,
+        willRename = true
+      },
+      foldingRange = {
+        refreshSupport = true
+      },
+      inlayHint = {
+        refreshSupport = true
+      },
+      semanticTokens = {
+        refreshSupport = true
+      },
+      symbol = {
+        dynamicRegistration = false,
+        symbolKind = {
+          valueSet = { 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26 }
+        }
+      },
+      workspaceEdit = {
+        changeAnnotationSupport = {
+          groupsOnLabel = true
+        },
+        documentChanges = true,
+        normalizesLineEndings = true,
+        resourceOperations = { "rename", "create", "delete" }
+      },
+      workspaceFolders = true
+    }
+  },
+  clientInfo = {
+    name = "Neovim",
+    version = "0.13.0+v0.13.0"
+  },
+  processId = 15833,
+  rootPath = "/home/m0squito/dotfiles_Arch",
+  rootUri = "file:///home/m0squito/dotfiles_Arch",
+  trace = "off",
+  workDoneToken = "1",
+  workspaceFolders = { {
+      name = "/home/m0squito/dotfiles_Arch",
+      uri = "file:///home/m0squito/dotfiles_Arch"
+    } }
+}
+[04:18:41.080][info] [#0:script/language.lua:137]: VSC language: nil
+[04:18:41.080][info] [#0:script/language.lua:138]: LS  language: en-us
+[04:18:41.080][info] [#0:script/workspace/workspace.lua:38]: Workspace init root: 	file:///home/m0squito/dotfiles_Arch
+[04:18:41.080][info] [#0:script/workspace/workspace.lua:42]: Log path: 	/home/m0squito/dotfiles_Arch/local/share/nvim/mason/packages/lua-language-server/libexec/log/file_home_m0squito_dotfiles_Arch.log
+[04:18:41.081][info] [#0:script/workspace/workspace.lua:48]: Workspace create: 	file:///home/m0squito/dotfiles_Arch
+[04:18:41.129][info] [#0:script/provider/provider.lua:49]: Load config from client	file:///home/m0squito/dotfiles_Arch
+[04:18:41.129][info] [#0:script/provider/provider.lua:50]: {
+  Lua = {
+    codeLens = {
+      enable = true
+    },
+    completion = {
+      callSnippet = "Replace"
+    },
+    doc = {
+      privateName = { "^_" }
+    },
+    hint = {
+      arrayIndex = "Disable",
+      enable = true,
+      paramName = "Disable",
+      paramType = true,
+      semicolon = "Disable",
+      setType = false
+    },
+    workspace = {
+      checkThirdParty = false
+    }
+  }
+}
+[04:18:41.129][info] [#0:script/provider/provider.lua:49]: Load config from client	file:///home/m0squito/dotfiles_Arch
+[04:18:41.129][info] [#0:script/provider/provider.lua:50]: {
+  Lua = {
+    codeLens = {
+      enable = true
+    },
+    completion = {
+      callSnippet = "Replace"
+    },
+    doc = {
+      privateName = { "^_" }
+    },
+    hint = {
+      arrayIndex = "Disable",
+      enable = true,
+      paramName = "Disable",
+      paramType = true,
+      semicolon = "Disable",
+      setType = false
+    },
+    workspace = {
+      checkThirdParty = false
+    }
+  }
+}
+[04:18:41.133][warn] [#0:script/config/loader.lua:116]: No config?	{}
+[04:18:41.133][info] [#0:script/provider/provider.lua:65]: Load config from client	fallback
+[04:18:41.133][info] [#0:script/provider/provider.lua:66]: nil
+[04:18:41.134][warn] [#0:script/config/loader.lua:116]: No config?	{}
+[04:18:41.134][info] [#0:script/provider/provider.lua:65]: Load config from client	fallback
+[04:18:41.134][info] [#0:script/provider/provider.lua:66]: nil
+[04:18:41.134][info] [#0:script/provider/provider.lua:49]: Load config from client	file:///home/m0squito/dotfiles_Arch
+[04:18:41.134][info] [#0:script/provider/provider.lua:50]: {
+  Lua = {
+    codeLens = {
+      enable = true
+    },
+    completion = {
+      callSnippet = "Replace"
+    },
+    doc = {
+      privateName = { "^_" }
+    },
+    hint = {
+      arrayIndex = "Disable",
+      enable = true,
+      paramName = "Disable",
+      paramType = true,
+      semicolon = "Disable",
+      setType = false
+    },
+    runtime = {
+      path = { "?.lua", "?/init.lua" },
+      pathStrict = true,
+      version = "LuaJIT"
+    },
+    workspace = {
+      checkThirdParty = false,
+      ignoreDir = { "/lua" },
+      library = { "/usr/share/nvim/runtime/lua" }
+    }
+  }
+}
+[04:18:41.135][warn] [#0:script/config/loader.lua:116]: No config?	{}
+[04:18:41.135][info] [#0:script/provider/provider.lua:65]: Load config from client	fallback
+[04:18:41.135][info] [#0:script/provider/provider.lua:66]: nil
+[04:18:41.290][info] [#0:script/library.lua:217]: Init builtin library at:	file:///home/m0squito/dotfiles_Arch
+[04:18:41.301][info] [#0:script/library.lua:217]: Init builtin library at:	nil
+[04:18:41.410][info] [#0:script/workspace/workspace.lua:340]: Preload start:	file:///home/m0squito/dotfiles_Arch
+[04:18:41.416][info] [#0:script/workspace/workspace.lua:346]: Scan files at:	file:///home/m0squito/dotfiles_Arch
+[04:18:41.944][info] [#0:script/workspace/workspace.lua:340]: Preload start:	<fallback>
+[04:18:41.946][info] [#0:script/workspace/workspace.lua:369]: Scan library at:	file:///home/m0squito/dotfiles_Arch/local/share/nvim/mason/packages/lua-language-server/libexec/meta/Lua%205.4%20en-us%20utf8/math.lua
+[04:18:41.947][info] [#0:script/workspace/workspace.lua:369]: Scan library at:	file:///home/m0squito/dotfiles_Arch/local/share/nvim/mason/packages/lua-language-server/libexec/meta/Lua%205.4%20en-us%20utf8/os.lua
+[04:18:41.947][info] [#0:script/workspace/workspace.lua:369]: Scan library at:	file:///home/m0squito/dotfiles_Arch/local/share/nvim/mason/packages/lua-language-server/libexec/meta/Lua%205.4%20en-us%20utf8/utf8.lua
+[04:18:41.947][info] [#0:script/workspace/workspace.lua:369]: Scan library at:	file:///home/m0squito/dotfiles_Arch/local/share/nvim/mason/packages/lua-language-server/libexec/meta/Lua%205.4%20en-us%20utf8/builtin.lua
+[04:18:41.947][info] [#0:script/workspace/workspace.lua:369]: Scan library at:	file:///home/m0squito/dotfiles_Arch/local/share/nvim/mason/packages/lua-language-server/libexec/meta/Lua%205.4%20en-us%20utf8/table.lua
+[04:18:41.947][info] [#0:script/workspace/workspace.lua:369]: Scan library at:	file:///home/m0squito/dotfiles_Arch/local/share/nvim/mason/packages/lua-language-server/libexec/meta/Lua%205.4%20en-us%20utf8/basic.lua
+[04:18:41.948][info] [#0:script/workspace/workspace.lua:369]: Scan library at:	file:///home/m0squito/dotfiles_Arch/local/share/nvim/mason/packages/lua-language-server/libexec/meta/Lua%205.4%20en-us%20utf8/string.lua
+[04:18:41.948][info] [#0:script/workspace/workspace.lua:369]: Scan library at:	file:///home/m0squito/dotfiles_Arch/local/share/nvim/mason/packages/lua-language-server/libexec/meta/Lua%205.4%20en-us%20utf8/coroutine.lua
+[04:18:41.948][info] [#0:script/workspace/workspace.lua:369]: Scan library at:	file:///home/m0squito/dotfiles_Arch/local/share/nvim/mason/packages/lua-language-server/libexec/meta/Lua%205.4%20en-us%20utf8/package.lua
+[04:18:41.949][info] [#0:script/workspace/workspace.lua:369]: Scan library at:	file:///home/m0squito/dotfiles_Arch/local/share/nvim/mason/packages/lua-language-server/libexec/meta/Lua%205.4%20en-us%20utf8/io.lua
+[04:18:41.949][info] [#0:script/workspace/workspace.lua:369]: Scan library at:	file:///home/m0squito/dotfiles_Arch/local/share/nvim/mason/packages/lua-language-server/libexec/meta/Lua%205.4%20en-us%20utf8/debug.lua
+[04:18:42.049][info] [#0:script/workspace/workspace.lua:397]: Found 11 files at:	<fallback>
+[04:18:42.049][info] [#0:script/workspace/loading.lua:160]: Load files from disk:	<fallback>
+[04:18:42.050][info] [#0:script/workspace/loading.lua:100]: Preload file at: file:///home/m0squito/dotfiles_Arch/local/share/nvim/mason/packages/lua-language-server/libexec/meta/Lua%205.4%20en-us%20utf8/debug.lua , size = 7.637 KB
+[04:18:42.056][info] [#0:script/workspace/loading.lua:112]: ++++As library of:	file:///home/m0squito/dotfiles_Arch/local/share/nvim/mason/packages/lua-language-server/libexec/meta/Lua%205.4%20en-us%20utf8/debug.lua
+[04:18:42.056][info] [#0:script/workspace/loading.lua:100]: Preload file at: file:///home/m0squito/dotfiles_Arch/local/share/nvim/mason/packages/lua-language-server/libexec/meta/Lua%205.4%20en-us%20utf8/io.lua , size = 6.364 KB
+[04:18:42.061][info] [#0:script/workspace/loading.lua:112]: ++++As library of:	file:///home/m0squito/dotfiles_Arch/local/share/nvim/mason/packages/lua-language-server/libexec/meta/Lua%205.4%20en-us%20utf8/io.lua
+[04:18:42.061][info] [#0:script/workspace/loading.lua:100]: Preload file at: file:///home/m0squito/dotfiles_Arch/local/share/nvim/mason/packages/lua-language-server/libexec/meta/Lua%205.4%20en-us%20utf8/package.lua , size = 2.944 KB
+[04:18:42.064][info] [#0:script/workspace/loading.lua:112]: ++++As library of:	file:///home/m0squito/dotfiles_Arch/local/share/nvim/mason/packages/lua-language-server/libexec/meta/Lua%205.4%20en-us%20utf8/package.lua
+[04:18:42.064][info] [#0:script/workspace/loading.lua:100]: Preload file at: file:///home/m0squito/dotfiles_Arch/local/share/nvim/mason/packages/lua-language-server/libexec/meta/Lua%205.4%20en-us%20utf8/coroutine.lua , size = 2.590 KB
+[04:18:42.066][info] [#0:script/workspace/loading.lua:112]: ++++As library of:	file:///home/m0squito/dotfiles_Arch/local/share/nvim/mason/packages/lua-language-server/libexec/meta/Lua%205.4%20en-us%20utf8/coroutine.lua
+[04:18:42.067][info] [#0:script/workspace/loading.lua:100]: Preload file at: file:///home/m0squito/dotfiles_Arch/local/share/nvim/mason/packages/lua-language-server/libexec/meta/Lua%205.4%20en-us%20utf8/string.lua , size = 6.389 KB
+[04:18:42.072][info] [#0:script/workspace/loading.lua:112]: ++++As library of:	file:///home/m0squito/dotfiles_Arch/local/share/nvim/mason/packages/lua-language-server/libexec/meta/Lua%205.4%20en-us%20utf8/string.lua
+[04:18:42.072][info] [#0:script/workspace/loading.lua:100]: Preload file at: file:///home/m0squito/dotfiles_Arch/local/share/nvim/mason/packages/lua-language-server/libexec/meta/Lua%205.4%20en-us%20utf8/basic.lua , size = 17.330 KB
+[04:18:42.080][info] [#0:script/workspace/loading.lua:112]: ++++As library of:	file:///home/m0squito/dotfiles_Arch/local/share/nvim/mason/packages/lua-language-server/libexec/meta/Lua%205.4%20en-us%20utf8/basic.lua
+[04:18:42.080][info] [#0:script/workspace/loading.lua:100]: Preload file at: file:///home/m0squito/dotfiles_Arch/local/share/nvim/mason/packages/lua-language-server/libexec/meta/Lua%205.4%20en-us%20utf8/table.lua , size = 5.020 KB
+[04:18:42.083][info] [#0:script/workspace/loading.lua:112]: ++++As library of:	file:///home/m0squito/dotfiles_Arch/local/share/nvim/mason/packages/lua-language-server/libexec/meta/Lua%205.4%20en-us%20utf8/table.lua
+[04:18:42.083][info] [#0:script/workspace/loading.lua:100]: Preload file at: file:///home/m0squito/dotfiles_Arch/local/share/nvim/mason/packages/lua-language-server/libexec/meta/Lua%205.4%20en-us%20utf8/builtin.lua , size = 0.302 KB
+[04:18:42.084][info] [#0:script/workspace/loading.lua:112]: ++++As library of:	file:///home/m0squito/dotfiles_Arch/local/share/nvim/mason/packages/lua-language-server/libexec/meta/Lua%205.4%20en-us%20utf8/builtin.lua
+[04:18:42.084][info] [#0:script/workspace/loading.lua:100]: Preload file at: file:///home/m0squito/dotfiles_Arch/local/share/nvim/mason/packages/lua-language-server/libexec/meta/Lua%205.4%20en-us%20utf8/utf8.lua , size = 2.387 KB
+[04:18:42.085][info] [#0:script/workspace/loading.lua:112]: ++++As library of:	file:///home/m0squito/dotfiles_Arch/local/share/nvim/mason/packages/lua-language-server/libexec/meta/Lua%205.4%20en-us%20utf8/utf8.lua
+[04:18:42.086][info] [#0:script/workspace/loading.lua:100]: Preload file at: file:///home/m0squito/dotfiles_Arch/local/share/nvim/mason/packages/lua-language-server/libexec/meta/Lua%205.4%20en-us%20utf8/os.lua , size = 5.608 KB
+[04:18:42.089][info] [#0:script/workspace/loading.lua:112]: ++++As library of:	file:///home/m0squito/dotfiles_Arch/local/share/nvim/mason/packages/lua-language-server/libexec/meta/Lua%205.4%20en-us%20utf8/os.lua
+[04:18:42.089][info] [#0:script/workspace/loading.lua:100]: Preload file at: file:///home/m0squito/dotfiles_Arch/local/share/nvim/mason/packages/lua-language-server/libexec/meta/Lua%205.4%20en-us%20utf8/math.lua , size = 8.593 KB
+[04:18:42.094][info] [#0:script/workspace/loading.lua:112]: ++++As library of:	file:///home/m0squito/dotfiles_Arch/local/share/nvim/mason/packages/lua-language-server/libexec/meta/Lua%205.4%20en-us%20utf8/math.lua
+[04:18:42.095][info] [#0:script/workspace/loading.lua:172]: Loaded files takes [0.049] sec: <fallback>
+[04:18:42.095][info] [#0:script/workspace/loading.lua:181]: Compile files takes [0.000] sec: <fallback>
+[04:18:42.095][info] [#0:script/workspace/loading.lua:182]: Loaded finish:	<fallback>
+[04:18:42.095][info] [#0:script/workspace/workspace.lua:399]: Preload finish at:	<fallback>
+[04:18:43.918][info] [#0:script/workspace/workspace.lua:369]: Scan library at:	file:///home/m0squito/dotfiles_Arch/local/share/nvim/mason/packages/lua-language-server/libexec/meta/LuaJIT%20en-us%20utf8/string.lua
+[04:18:43.919][info] [#0:script/workspace/workspace.lua:369]: Scan library at:	file:///home/m0squito/dotfiles_Arch/local/share/nvim/mason/packages/lua-language-server/libexec/meta/LuaJIT%20en-us%20utf8/table/new.lua
+[04:18:43.919][info] [#0:script/workspace/workspace.lua:369]: Scan library at:	file:///home/m0squito/dotfiles_Arch/local/share/nvim/mason/packages/lua-language-server/libexec/meta/LuaJIT%20en-us%20utf8/basic.lua
+[04:18:43.919][info] [#0:script/workspace/workspace.lua:369]: Scan library at:	file:///home/m0squito/dotfiles_Arch/local/share/nvim/mason/packages/lua-language-server/libexec/meta/LuaJIT%20en-us%20utf8/string/buffer.lua
+[04:18:43.919][info] [#0:script/workspace/workspace.lua:369]: Scan library at:	file:///home/m0squito/dotfiles_Arch/local/share/nvim/mason/packages/lua-language-server/libexec/meta/LuaJIT%20en-us%20utf8/coroutine.lua
+[04:18:43.919][info] [#0:script/workspace/workspace.lua:369]: Scan library at:	file:///home/m0squito/dotfiles_Arch/local/share/nvim/mason/packages/lua-language-server/libexec/meta/LuaJIT%20en-us%20utf8/io.lua
+[04:18:43.919][info] [#0:script/workspace/workspace.lua:369]: Scan library at:	file:///home/m0squito/dotfiles_Arch/local/share/nvim/mason/packages/lua-language-server/libexec/meta/LuaJIT%20en-us%20utf8/package.lua
+[04:18:43.919][info] [#0:script/workspace/workspace.lua:369]: Scan library at:	file:///home/m0squito/dotfiles_Arch/local/share/nvim/mason/packages/lua-language-server/libexec/meta/LuaJIT%20en-us%20utf8/math.lua
+[04:18:43.919][info] [#0:script/workspace/workspace.lua:369]: Scan library at:	file:///home/m0squito/dotfiles_Arch/local/share/nvim/mason/packages/lua-language-server/libexec/meta/LuaJIT%20en-us%20utf8/debug.lua
+[04:18:43.919][info] [#0:script/workspace/workspace.lua:369]: Scan library at:	file:///home/m0squito/dotfiles_Arch/local/share/nvim/mason/packages/lua-language-server/libexec/meta/LuaJIT%20en-us%20utf8/jit/util.lua
+[04:18:43.919][info] [#0:script/workspace/workspace.lua:369]: Scan library at:	file:///home/m0squito/dotfiles_Arch/local/share/nvim/mason/packages/lua-language-server/libexec/meta/LuaJIT%20en-us%20utf8/builtin.lua
+[04:18:43.919][info] [#0:script/workspace/workspace.lua:369]: Scan library at:	file:///home/m0squito/dotfiles_Arch/local/share/nvim/mason/packages/lua-language-server/libexec/meta/LuaJIT%20en-us%20utf8/jit/profile.lua
+[04:18:43.919][info] [#0:script/workspace/workspace.lua:369]: Scan library at:	file:///home/m0squito/dotfiles_Arch/local/share/nvim/mason/packages/lua-language-server/libexec/meta/LuaJIT%20en-us%20utf8/jit.lua
+[04:18:43.920][info] [#0:script/workspace/workspace.lua:369]: Scan library at:	file:///home/m0squito/dotfiles_Arch/local/share/nvim/mason/packages/lua-language-server/libexec/meta/LuaJIT%20en-us%20utf8/ffi.lua
+[04:18:43.920][info] [#0:script/workspace/workspace.lua:369]: Scan library at:	file:///home/m0squito/dotfiles_Arch/local/share/nvim/mason/packages/lua-language-server/libexec/meta/LuaJIT%20en-us%20utf8/table/clear.lua
+[04:18:43.920][info] [#0:script/workspace/workspace.lua:369]: Scan library at:	file:///home/m0squito/dotfiles_Arch/local/share/nvim/mason/packages/lua-language-server/libexec/meta/LuaJIT%20en-us%20utf8/bit.lua
+[04:18:43.920][info] [#0:script/workspace/workspace.lua:369]: Scan library at:	file:///home/m0squito/dotfiles_Arch/local/share/nvim/mason/packages/lua-language-server/libexec/meta/LuaJIT%20en-us%20utf8/table.lua
+[04:18:43.920][info] [#0:script/workspace/workspace.lua:369]: Scan library at:	file:///usr/share/nvim/runtime/lua
+[04:18:43.927][info] [#0:script/workspace/workspace.lua:369]: Scan library at:	file:///home/m0squito/dotfiles_Arch/local/share/nvim/mason/packages/lua-language-server/libexec/meta/LuaJIT%20en-us%20utf8/os.lua
+[04:18:44.059][info] [#0:script/workspace/workspace.lua:397]: Found 4879 files at:	file:///home/m0squito/dotfiles_Arch
+[04:18:44.059][info] [#0:script/workspace/loading.lua:160]: Load files from disk:	file:///home/m0squito/dotfiles_Arch
+[04:18:44.060][info] [#0:script/workspace/loading.lua:100]: Preload file at: file:///home/m0squito/dotfiles_Arch/local/share/nvim/mason/packages/lua-language-server/libexec/meta/LuaJIT%20en-us%20utf8/os.lua , size = 5.608 KB
+[04:18:44.075][info] [#0:script/workspace/loading.lua:112]: ++++As library of:	file:///home/m0squito/dotfiles_Arch/local/share/nvim/mason/packages/lua-language-server/libexec/meta/LuaJIT%20en-us%20utf8/os.lua
+[04:18:44.075][info] [#0:script/workspace/loading.lua:100]: Preload file at: file:///usr/share/nvim/runtime/lua/coxpcall.lua , size = 4.403 KB
+[04:18:44.080][info] [#0:script/workspace/loading.lua:112]: ++++As library of:	file:///usr/share/nvim/runtime/lua
+[04:18:44.081][info] [#0:script/workspace/loading.lua:100]: Preload file at: file:///usr/share/nvim/runtime/lua/editorconfig.lua , size = 12.135 KB
+[04:18:44.091][info] [#0:script/workspace/loading.lua:112]: ++++As library of:	file:///usr/share/nvim/runtime/lua
+[04:18:44.091][info] [#0:script/workspace/loading.lua:100]: Preload file at: file:///usr/share/nvim/runtime/lua/man.lua , size = 25.899 KB
+[04:18:44.110][info] [#0:script/workspace/loading.lua:112]: ++++As library of:	file:///usr/share/nvim/runtime/lua
+[04:18:44.110][info] [#0:script/workspace/loading.lua:100]: Preload file at: file:///usr/share/nvim/runtime/lua/nvim/autoread.lua , size = 6.123 KB
+[04:18:44.117][info] [#0:script/workspace/loading.lua:112]: ++++As library of:	file:///usr/share/nvim/runtime/lua
+[04:18:44.117][info] [#0:script/workspace/loading.lua:100]: Preload file at: file:///usr/share/nvim/runtime/lua/nvim/dir/fs.lua , size = 2.953 KB
+[04:18:44.120][info] [#0:script/workspace/loading.lua:112]: ++++As library of:	file:///usr/share/nvim/runtime/lua
+[04:18:44.120][info] [#0:script/workspace/loading.lua:100]: Preload file at: file:///usr/share/nvim/runtime/lua/nvim/dir.lua , size = 10.923 KB
+[04:18:44.129][info] [#0:script/workspace/loading.lua:112]: ++++As library of:	file:///usr/share/nvim/runtime/lua
+[04:18:44.129][info] [#0:script/workspace/loading.lua:100]: Preload file at: file:///usr/share/nvim/runtime/lua/nvim/matchparen.lua , size = 9.255 KB
+[04:18:44.138][info] [#0:script/workspace/loading.lua:112]: ++++As library of:	file:///usr/share/nvim/runtime/lua
+[04:18:44.138][info] [#0:script/workspace/loading.lua:100]: Preload file at: file:///usr/share/nvim/runtime/lua/nvim/spellfile.lua , size = 8.177 KB
+[04:18:44.143][info] [#0:script/workspace/loading.lua:112]: ++++As library of:	file:///usr/share/nvim/runtime/lua
+[04:18:44.144][info] [#0:script/workspace/loading.lua:100]: Preload file at: file:///usr/share/nvim/runtime/lua/nvim/tutor.lua , size = 3.258 KB
+[04:18:44.148][info] [#0:script/workspace/loading.lua:112]: ++++As library of:	file:///usr/share/nvim/runtime/lua
+[04:18:44.148][info] [#0:script/workspace/loading.lua:100]: Preload file at: file:///usr/share/nvim/runtime/lua/nvim/zip/health.lua , size = 1.567 KB
+[04:18:44.149][info] [#0:script/workspace/loading.lua:112]: ++++As library of:	file:///usr/share/nvim/runtime/lua
+[04:18:44.149][info] [#0:script/workspace/loading.lua:100]: Preload file at: file:///usr/share/nvim/runtime/lua/nvim/zip.lua , size = 17.737 KB
+[04:18:44.178][info] [#0:script/workspace/loading.lua:112]: ++++As library of:	file:///usr/share/nvim/runtime/lua
+[04:18:44.178][info] [#0:script/workspace/loading.lua:100]: Preload file at: file:///usr/share/nvim/runtime/lua/uv/_meta.lua , size = 176.189 KB
+[04:18:44.281][info] [#0:script/workspace/loading.lua:112]: ++++As library of:	file:///usr/share/nvim/runtime/lua
+[04:18:44.281][info] [#0:script/workspace/loading.lua:100]: Preload file at: file:///usr/share/nvim/runtime/lua/vim/F.lua , size = 1.846 KB
+[04:18:44.283][info] [#0:script/workspace/loading.lua:112]: ++++As library of:	file:///usr/share/nvim/runtime/lua
+[04:18:44.283][info] [#0:script/workspace/loading.lua:100]: Preload file at: file:///usr/share/nvim/runtime/lua/vim/_comment.lua , size = 9.015 KB
+[04:18:44.289][info] [#0:script/workspace/loading.lua:112]: ++++As library of:	file:///usr/share/nvim/runtime/lua
+[04:18:44.289][info] [#0:script/workspace/loading.lua:100]: Preload file at: file:///usr/share/nvim/runtime/lua/vim/_core/cmdwin.lua , size = 7.678 KB
+[04:18:44.294][info] [#0:script/workspace/loading.lua:112]: ++++As library of:	file:///usr/share/nvim/runtime/lua
+[04:18:44.295][info] [#0:script/workspace/loading.lua:100]: Preload file at: file:///usr/share/nvim/runtime/lua/vim/_core/defaults.lua , size = 39.938 KB
+[04:18:44.316][info] [#0:script/workspace/loading.lua:112]: ++++As library of:	file:///usr/share/nvim/runtime/lua
+[04:18:44.316][info] [#0:script/workspace/loading.lua:100]: Preload file at: file:///usr/share/nvim/runtime/lua/vim/_core/editor.lua , size = 46.884 KB
+[04:18:44.346][info] [#0:script/workspace/loading.lua:112]: ++++As library of:	file:///usr/share/nvim/runtime/lua
+[04:18:44.346][info] [#0:script/workspace/loading.lua:100]: Preload file at: file:///usr/share/nvim/runtime/lua/vim/_core/ex_cmd.lua , size = 11.304 KB
+[04:18:44.355][info] [#0:script/workspace/loading.lua:112]: ++++As library of:	file:///usr/share/nvim/runtime/lua
+[04:18:44.355][info] [#0:script/workspace/loading.lua:100]: Preload file at: file:///usr/share/nvim/runtime/lua/vim/_core/exmode.lua , size = 8.160 KB
+[04:18:44.359][info] [#0:script/workspace/loading.lua:112]: ++++As library of:	file:///usr/share/nvim/runtime/lua
+[04:18:44.359][info] [#0:script/workspace/loading.lua:100]: Preload file at: file:///usr/share/nvim/runtime/lua/vim/_core/exrc.lua , size = 0.540 KB
+[04:18:44.360][info] [#0:script/workspace/loading.lua:112]: ++++As library of:	file:///usr/share/nvim/runtime/lua
+[04:18:44.360][info] [#0:script/workspace/loading.lua:100]: Preload file at: file:///usr/share/nvim/runtime/lua/vim/_core/help.lua , size = 19.138 KB
+[04:18:44.372][info] [#0:script/workspace/loading.lua:112]: ++++As library of:	file:///usr/share/nvim/runtime/lua
+[04:18:44.372][info] [#0:script/workspace/loading.lua:100]: Preload file at: file:///usr/share/nvim/runtime/lua/vim/_core/log.lua , size = 0.686 KB
+[04:18:44.373][info] [#0:script/workspace/loading.lua:112]: ++++As library of:	file:///usr/share/nvim/runtime/lua
+[04:18:44.373][info] [#0:script/workspace/loading.lua:100]: Preload file at: file:///usr/share/nvim/runtime/lua/vim/_core/marks.lua , size = 5.391 KB
+[04:18:44.378][info] [#0:script/workspace/loading.lua:112]: ++++As library of:	file:///usr/share/nvim/runtime/lua
+[04:18:44.378][info] [#0:script/workspace/loading.lua:100]: Preload file at: file:///usr/share/nvim/runtime/lua/vim/_core/mcursor.lua , size = 10.021 KB
+[04:18:44.385][info] [#0:script/workspace/loading.lua:112]: ++++As library of:	file:///usr/share/nvim/runtime/lua
+[04:18:44.386][info] [#0:script/workspace/loading.lua:100]: Preload file at: file:///usr/share/nvim/runtime/lua/vim/_core/proc.lua , size = 0.562 KB
+[04:18:44.386][info] [#0:script/workspace/loading.lua:112]: ++++As library of:	file:///usr/share/nvim/runtime/lua
+[04:18:44.386][info] [#0:script/workspace/loading.lua:100]: Preload file at: file:///usr/share/nvim/runtime/lua/vim/_core/options.lua , size = 17.598 KB
+[04:18:44.392][info] [#0:script/workspace/loading.lua:112]: ++++As library of:	file:///usr/share/nvim/runtime/lua
+[04:18:44.392][info] [#0:script/workspace/loading.lua:100]: Preload file at: file:///usr/share/nvim/runtime/lua/vim/_core/server.lua , size = 10.598 KB
+[04:18:44.400][info] [#0:script/workspace/loading.lua:112]: ++++As library of:	file:///usr/share/nvim/runtime/lua
+[04:18:44.400][info] [#0:script/workspace/loading.lua:100]: Preload file at: file:///usr/share/nvim/runtime/lua/vim/_core/shared.lua , size = 50.973 KB
+[04:18:44.431][info] [#0:script/workspace/loading.lua:112]: ++++As library of:	file:///usr/share/nvim/runtime/lua
+[04:18:44.431][info] [#0:script/workspace/loading.lua:100]: Preload file at: file:///usr/share/nvim/runtime/lua/vim/_core/spell.lua , size = 1.574 KB
+[04:18:44.432][info] [#0:script/workspace/loading.lua:112]: ++++As library of:	file:///usr/share/nvim/runtime/lua
+[04:18:44.432][info] [#0:script/workspace/loading.lua:100]: Preload file at: file:///usr/share/nvim/runtime/lua/vim/_core/stringbuffer.lua , size = 2.928 KB
+[04:18:44.435][info] [#0:script/workspace/loading.lua:112]: ++++As library of:	file:///usr/share/nvim/runtime/lua
+[04:18:44.435][info] [#0:script/workspace/loading.lua:100]: Preload file at: file:///usr/share/nvim/runtime/lua/vim/_core/swapfile.lua , size = 2.718 KB
+[04:18:44.437][info] [#0:script/workspace/loading.lua:112]: ++++As library of:	file:///usr/share/nvim/runtime/lua
+[04:18:44.437][info] [#0:script/workspace/loading.lua:100]: Preload file at: file:///usr/share/nvim/runtime/lua/vim/_core/system.lua , size = 18.853 KB
+[04:18:44.449][info] [#0:script/workspace/loading.lua:112]: ++++As library of:	file:///usr/share/nvim/runtime/lua
+[04:18:44.449][info] [#0:script/workspace/loading.lua:100]: Preload file at: file:///usr/share/nvim/runtime/lua/vim/_core/table.lua , size = 0.494 KB
+[04:18:44.450][info] [#0:script/workspace/loading.lua:112]: ++++As library of:	file:///usr/share/nvim/runtime/lua
+[04:18:44.450][info] [#0:script/workspace/loading.lua:100]: Preload file at: file:///usr/share/nvim/runtime/lua/vim/_core/tag.lua , size = 1.959 KB
+[04:18:44.452][info] [#0:script/workspace/loading.lua:112]: ++++As library of:	file:///usr/share/nvim/runtime/lua
+[04:18:44.452][info] [#0:script/workspace/loading.lua:100]: Preload file at: file:///usr/share/nvim/runtime/lua/vim/_core/time.lua , size = 1.464 KB
+[04:18:44.453][info] [#0:script/workspace/loading.lua:112]: ++++As library of:	file:///usr/share/nvim/runtime/lua
+[04:18:44.453][info] [#0:script/workspace/loading.lua:100]: Preload file at: file:///usr/share/nvim/runtime/lua/vim/_core/ui.lua , size = 0.733 KB
+[04:18:44.454][info] [#0:script/workspace/loading.lua:112]: ++++As library of:	file:///usr/share/nvim/runtime/lua
+[04:18:44.454][info] [#0:script/workspace/loading.lua:100]: Preload file at: file:///usr/share/nvim/runtime/lua/vim/_core/ui2/cmdline.lua , size = 7.622 KB
+[04:18:44.465][info] [#0:script/workspace/loading.lua:112]: ++++As library of:	file:///usr/share/nvim/runtime/lua
+[04:18:44.465][info] [#0:script/workspace/loading.lua:100]: Preload file at: file:///usr/share/nvim/runtime/lua/vim/_core/ui2/messages.lua , size = 35.034 KB
+[04:18:44.495][info] [#0:script/workspace/loading.lua:112]: ++++As library of:	file:///usr/share/nvim/runtime/lua
+[04:18:44.495][info] [#0:script/workspace/loading.lua:100]: Preload file at: file:///usr/share/nvim/runtime/lua/vim/_core/util.lua , size = 9.118 KB
+[04:18:44.504][info] [#0:script/workspace/loading.lua:112]: ++++As library of:	file:///usr/share/nvim/runtime/lua
+[04:18:44.504][info] [#0:script/workspace/loading.lua:100]: Preload file at: file:///usr/share/nvim/runtime/lua/vim/_core/ui2.lua , size = 11.646 KB
+[04:18:44.512][info] [#0:script/workspace/loading.lua:112]: ++++As library of:	file:///usr/share/nvim/runtime/lua
+[04:18:44.512][info] [#0:script/workspace/loading.lua:100]: Preload file at: file:///usr/share/nvim/runtime/lua/vim/_core/vimfn.lua , size = 0.794 KB
+[04:18:44.513][info] [#0:script/workspace/loading.lua:112]: ++++As library of:	file:///usr/share/nvim/runtime/lua
+[04:18:44.513][info] [#0:script/workspace/loading.lua:100]: Preload file at: file:///usr/share/nvim/runtime/lua/vim/_ftplugin/lua.lua , size = 0.540 KB
+[04:18:44.514][info] [#0:script/workspace/loading.lua:112]: ++++As library of:	file:///usr/share/nvim/runtime/lua
+[04:18:44.514][info] [#0:script/workspace/loading.lua:100]: Preload file at: file:///usr/share/nvim/runtime/lua/vim/_init_packages.lua , size = 3.420 KB
+[04:18:44.518][info] [#0:script/workspace/loading.lua:112]: ++++As library of:	file:///usr/share/nvim/runtime/lua
+[04:18:44.518][info] [#0:script/workspace/loading.lua:100]: Preload file at: file:///usr/share/nvim/runtime/lua/vim/_inspector.lua , size = 13.843 KB
+[04:18:44.527][info] [#0:script/workspace/loading.lua:112]: ++++As library of:	file:///usr/share/nvim/runtime/lua
+[04:18:44.528][info] [#0:script/workspace/loading.lua:100]: Preload file at: file:///usr/share/nvim/runtime/lua/vim/_meta/api_keysets.gen.lua , size = 14.496 KB
+[04:18:44.542][info] [#0:script/workspace/loading.lua:112]: ++++As library of:	file:///usr/share/nvim/runtime/lua
+[04:18:44.542][info] [#0:script/workspace/loading.lua:100]: Preload file at: file:///usr/share/nvim/runtime/lua/vim/_meta/api.gen.lua , size = 115.950 KB
+[04:18:44.613][info] [#0:script/workspace/loading.lua:112]: ++++As library of:	file:///usr/share/nvim/runtime/lua
+[04:18:44.613][info] [#0:script/workspace/loading.lua:100]: Preload file at: file:///usr/share/nvim/runtime/lua/vim/_meta/api_keysets_extra.lua , size = 8.122 KB
+[04:18:44.619][info] [#0:script/workspace/loading.lua:112]: ++++As library of:	file:///usr/share/nvim/runtime/lua
+[04:18:44.619][info] [#0:script/workspace/loading.lua:100]: Preload file at: file:///usr/share/nvim/runtime/lua/vim/_meta/base64.lua , size = 0.406 KB
+[04:18:44.620][info] [#0:script/workspace/loading.lua:112]: ++++As library of:	file:///usr/share/nvim/runtime/lua
+[04:18:44.620][info] [#0:script/workspace/loading.lua:100]: Preload file at: file:///usr/share/nvim/runtime/lua/vim/_meta/builtin.lua , size = 10.760 KB
+[04:18:44.630][info] [#0:script/workspace/loading.lua:112]: ++++As library of:	file:///usr/share/nvim/runtime/lua
+[04:18:44.630][info] [#0:script/workspace/loading.lua:100]: Preload file at: file:///usr/share/nvim/runtime/lua/vim/_meta/events.lua , size = 2.760 KB
+[04:18:44.632][info] [#0:script/workspace/loading.lua:112]: ++++As library of:	file:///usr/share/nvim/runtime/lua
+[04:18:44.632][info] [#0:script/workspace/loading.lua:100]: Preload file at: file:///usr/share/nvim/runtime/lua/vim/_meta/json.lua , size = 2.664 KB
+[04:18:44.634][info] [#0:script/workspace/loading.lua:112]: ++++As library of:	file:///usr/share/nvim/runtime/lua
+[04:18:44.634][info] [#0:script/workspace/loading.lua:100]: Preload file at: file:///usr/share/nvim/runtime/lua/vim/_meta/lpeg.lua , size = 15.396 KB
+[04:18:44.639][info] [#0:script/workspace/loading.lua:112]: ++++As library of:	file:///usr/share/nvim/runtime/lua
+[04:18:44.639][info] [#0:script/workspace/loading.lua:100]: Preload file at: file:///usr/share/nvim/runtime/lua/vim/_meta/misc.lua , size = 0.681 KB
+[04:18:44.640][info] [#0:script/workspace/loading.lua:112]: ++++As library of:	file:///usr/share/nvim/runtime/lua
+[04:18:44.640][info] [#0:script/workspace/loading.lua:100]: Preload file at: file:///usr/share/nvim/runtime/lua/vim/_meta/mpack.lua , size = 0.586 KB
+[04:18:44.641][info] [#0:script/workspace/loading.lua:112]: ++++As library of:	file:///usr/share/nvim/runtime/lua
+[04:18:44.641][info] [#0:script/workspace/loading.lua:100]: Preload file at: file:///usr/share/nvim/runtime/lua/vim/_meta/re.lua , size = 2.265 KB
+[04:18:44.642][info] [#0:script/workspace/loading.lua:112]: ++++As library of:	file:///usr/share/nvim/runtime/lua
+[04:18:44.642][info] [#0:script/workspace/loading.lua:100]: Preload file at: file:///usr/share/nvim/runtime/lua/vim/_meta/options.gen.lua , size = 342.110 KB
+[04:18:44.791][info] [#0:script/workspace/loading.lua:112]: ++++As library of:	file:///usr/share/nvim/runtime/lua
+[04:18:44.791][info] [#0:script/workspace/loading.lua:100]: Preload file at: file:///usr/share/nvim/runtime/lua/vim/_meta/regex.lua , size = 1.735 KB
+[04:18:44.793][info] [#0:script/workspace/loading.lua:112]: ++++As library of:	file:///usr/share/nvim/runtime/lua
+[04:18:44.793][info] [#0:script/workspace/loading.lua:100]: Preload file at: file:///usr/share/nvim/runtime/lua/vim/_meta/spell.lua , size = 1.012 KB
+[04:18:44.793][info] [#0:script/workspace/loading.lua:112]: ++++As library of:	file:///usr/share/nvim/runtime/lua
+[04:18:44.793][info] [#0:script/workspace/loading.lua:100]: Preload file at: file:///usr/share/nvim/runtime/lua/vim/_meta/tui.lua , size = 0.328 KB
+[04:18:44.794][info] [#0:script/workspace/loading.lua:112]: ++++As library of:	file:///usr/share/nvim/runtime/lua
+[04:18:44.794][info] [#0:script/workspace/loading.lua:100]: Preload file at: file:///usr/share/nvim/runtime/lua/vim/_meta/vimfn.gen.lua , size = 433.695 KB
+[04:18:44.965][warn] [#0:script/files.lua:531]: Parse LuaDoc of [file:///usr/share/nvim/runtime/lua/vim/_meta/vimfn.gen.lua] takes [0.108] sec, size [444.104] kb.
+[04:18:44.987][info] [#0:script/workspace/loading.lua:112]: ++++As library of:	file:///usr/share/nvim/runtime/lua

@@ -1,10 +1,10 @@
-[15:49:44.780][info] [#0:/home/m0squito/dotfiles_Arch/local/share/nvim/mason/packages/lua-language-server/libexec/main.lua:71]: Lua Lsp startup, root: 	/home/m0squito/dotfiles_Arch/local/share/nvim/mason/packages/lua-language-server/libexec
-[15:49:44.780][info] [#0:/home/m0squito/dotfiles_Arch/local/share/nvim/mason/packages/lua-language-server/libexec/main.lua:72]: ROOT:	/home/m0squito/dotfiles_Arch/local/share/nvim/mason/packages/lua-language-server/libexec
-[15:49:44.780][info] [#0:/home/m0squito/dotfiles_Arch/local/share/nvim/mason/packages/lua-language-server/libexec/main.lua:73]: LOGPATH:	/home/m0squito/dotfiles_Arch/local/share/nvim/mason/packages/lua-language-server/libexec/log
-[15:49:44.780][info] [#0:/home/m0squito/dotfiles_Arch/local/share/nvim/mason/packages/lua-language-server/libexec/main.lua:74]: METAPATH:	/home/m0squito/dotfiles_Arch/local/share/nvim/mason/packages/lua-language-server/libexec/meta
-[15:49:44.780][info] [#0:/home/m0squito/dotfiles_Arch/local/share/nvim/mason/packages/lua-language-server/libexec/main.lua:75]: VERSION:	3.19.4
-[15:49:44.810][info] [#0:script/proto/proto.lua:260]: Listen Mode: stdio
-[15:49:44.810][info] [#0:script/service/service.lua:147]: 
+[04:33:02.973][info] [#0:/home/m0squito/dotfiles_Arch/local/share/nvim/mason/packages/lua-language-server/libexec/main.lua:71]: Lua Lsp startup, root: 	/home/m0squito/dotfiles_Arch/local/share/nvim/mason/packages/lua-language-server/libexec
+[04:33:02.973][info] [#0:/home/m0squito/dotfiles_Arch/local/share/nvim/mason/packages/lua-language-server/libexec/main.lua:72]: ROOT:	/home/m0squito/dotfiles_Arch/local/share/nvim/mason/packages/lua-language-server/libexec
+[04:33:02.973][info] [#0:/home/m0squito/dotfiles_Arch/local/share/nvim/mason/packages/lua-language-server/libexec/main.lua:73]: LOGPATH:	/home/m0squito/dotfiles_Arch/local/share/nvim/mason/packages/lua-language-server/libexec/log
+[04:33:02.973][info] [#0:/home/m0squito/dotfiles_Arch/local/share/nvim/mason/packages/lua-language-server/libexec/main.lua:74]: METAPATH:	/home/m0squito/dotfiles_Arch/local/share/nvim/mason/packages/lua-language-server/libexec/meta
+[04:33:02.973][info] [#0:/home/m0squito/dotfiles_Arch/local/share/nvim/mason/packages/lua-language-server/libexec/main.lua:75]: VERSION:	3.19.4
+[04:33:03.005][info] [#0:script/proto/proto.lua:260]: Listen Mode: stdio
+[04:33:03.005][info] [#0:script/service/service.lua:147]: 
 ========= Medical Examination Report =========
     --------------- Memory ---------------
         Total: 1.861 MB
@@ -26,7 +26,7 @@
         Holdon:   0
         Waiting:  0
 ==============================================
-[15:49:44.817][info] [#0:script/client.lua:677]: Client init	{
+[04:33:03.011][info] [#0:script/client.lua:677]: Client init	{
   capabilities = {
     general = {
       positionEncodings = { "utf-8", "utf-16", "utf-32" }
@@ -284,7 +284,7 @@
     name = "Neovim",
     version = "0.13.0+v0.13.0"
   },
-  processId = 3432,
+  processId = 20944,
   rootPath = "/home/m0squito/dotfiles_Arch/config/nvim",
   rootUri = "file:///home/m0squito/dotfiles_Arch/config/nvim",
   trace = "off",
@@ -294,7 +294,7 @@
       uri = "file:///home/m0squito/dotfiles_Arch/config/nvim"
     } }
 }
-[15:49:44.817][info] [#0:script/language.lua:137]: VSC language: nil
-[15:49:44.817][info] [#0:script/language.lua:138]: LS  language: en-us
-[15:49:44.818][info] [#0:script/workspace/workspace.lua:38]: Workspace init root: 	file:///home/m0squito/dotfiles_Arch/config/nvim
-[15:49:44.818][info] [#0:script/workspace/workspace.lua:42]: Log path: 	/home/m0squito/dotfiles_Arch/local/share/nvim/mason/packages/lua-language-server/libexec/log/file_home_m0squito_dotfiles_Arch_config_nvim.log
+[04:33:03.012][info] [#0:script/language.lua:137]: VSC language: nil
+[04:33:03.012][info] [#0:script/language.lua:138]: LS  language: en-us
+[04:33:03.012][info] [#0:script/workspace/workspace.lua:38]: Workspace init root: 	file:///home/m0squito/dotfiles_Arch/config/nvim
+[04:33:03.012][info] [#0:script/workspace/workspace.lua:42]: Log path: 	/home/m0squito/dotfiles_Arch/local/share/nvim/mason/packages/lua-language-server/libexec/log/file_home_m0squito_dotfiles_Arch_config_nvim.log

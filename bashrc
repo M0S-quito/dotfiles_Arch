@@ -8,8 +8,12 @@
 # alias
 alias ls='ls --color=auto'
 alias grep='grep --color=auto'
+# custom
 alias sleep='systemctl suspend'
 alias update='arch-update.sh'
+alias ssarea='grim -g "$(slurp)" - | wl-copy'
+alias sssave='grim -g "$(slurp)" "$HOME/Downloads/screenshot/$(date +%Y%m%d-%H%M%S).png"'
+
 ## scrcpy adb close
 alias scrcpy='scrcpy --kill-adb-on-close'
 ## website
