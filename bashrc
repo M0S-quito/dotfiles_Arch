@@ -23,7 +23,7 @@ alias GPT='firefox --new-window https://chatgpt.com/ >/dev/null 2>&1 &'
 export PATH="$HOME/.local/bin:$PATH"
 
 # source
-source "$HOME/shared_storage/Obsidian/Obsidian/obsidian.sh"
+source "$HOME/shared_storage/m0squito_wiki/98_Src/m0squito_wiki.sh"
 
 # Git information
 git_prompt() {
